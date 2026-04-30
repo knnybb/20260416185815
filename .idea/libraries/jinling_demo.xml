@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="jinling-demo">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/jinling-demo.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
