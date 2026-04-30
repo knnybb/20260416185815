@@ -1,0 +1,38 @@
+# IDE
+.idea/
+.vscode/
+
+# Playwright CLI logs
+.playwright-cli/
+
+# WorkBuddy
+.workbuddy/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ZIP files
+*.zip
