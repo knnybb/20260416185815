@@ -1,0 +1,36 @@
+[   13066ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap:0
+[   13095ms] [LOG] [Seed] 开始填充模拟数据... @ http://localhost:3002/src/mock/seed.js?t=1776402451326:148
+[   13242ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3002/favicon.ico:0
+[   13270ms] [LOG] [Seed] 模拟数据填充完成！ @ http://localhost:3002/src/mock/seed.js?t=1776402451326:192
+[  553637ms] [WARNING] [Vue warn]: Failed to resolve component: ImgWithFallback
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <SpotCard key="spot001" spot= {id: spot001, name: 夫子庙, category: 历史古迹, tags: Array(3), images: Array(3)} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <BaseTransition mode="out-in" appear=false persisted=false  ... > 
+  at <Transition name="fade" mode="out-in" > 
+  at <RouterView> 
+  at <App> @ http://localhost:3002/node_modules/.vite/deps/vue.runtime.esm-bundler-DaROHT9e.js?v=97be9df3:1735
+[  553639ms] [WARNING] [Vue warn]: Failed to resolve component: ImgWithFallback
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <SpotCard key="spot002" spot= {id: spot002, name: 中山陵, category: 历史古迹, tags: Array(3), images: Array(3)} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <BaseTransition mode="out-in" appear=false persisted=false  ... > 
+  at <Transition name="fade" mode="out-in" > 
+  at <RouterView> 
+  at <App> @ http://localhost:3002/node_modules/.vite/deps/vue.runtime.esm-bundler-DaROHT9e.js?v=97be9df3:1735
+[  553640ms] [WARNING] [Vue warn]: Failed to resolve component: ImgWithFallback
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <SpotCard key="spot003" spot= {id: spot003, name: 明孝陵, category: 历史古迹, tags: Array(3), images: Array(3)} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <BaseTransition mode="out-in" appear=false persisted=false  ... > 
+  at <Transition name="fade" mode="out-in" > 
+  at <RouterView> 
+  at <App> @ http://localhost:3002/node_modules/.vite/deps/vue.runtime.esm-bundler-DaROHT9e.js?v=97be9df3:1735
+[  553641ms] [WARNING] [Vue warn]: Failed to resolve component: ImgWithFallback
+If this is a native custom element, make sure to exclude it from component resolution via compilerOptions.isCustomElement. 
+  at <SpotCard key="spot004" spot= {id: spot004, name: 大报恩寺遗址, category: 宗教文化, tags: Array(3), images: Array(3)} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <BaseTransition mode="out-in" appear=false persisted=false  ... > 
+  at <Transition name="fade" mode="out-in" > 
+  at <RouterView> 
+  at <App> @ http://localhost:3002/node_modules/.vite/deps/vue.runtime.esm-bundler-DaROHT9e.js?v=97be9df3:1735

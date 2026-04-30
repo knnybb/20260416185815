@@ -1,0 +1,54 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - link "🏛️ 寻觅金陵" [ref=e6] [cursor=pointer]:
+        - /url: "#/"
+        - generic [ref=e7]: 🏛️
+        - generic [ref=e8]: 寻觅金陵
+      - generic [ref=e9]:
+        - link "🏯 景点探索" [ref=e10] [cursor=pointer]:
+          - /url: "#/spots"
+          - generic [ref=e11]: 🏯
+          - text: 景点探索
+        - link "🍜 美食发现" [ref=e12] [cursor=pointer]:
+          - /url: "#/food"
+          - generic [ref=e13]: 🍜
+          - text: 美食发现
+        - link "🎁 文创商城" [ref=e14] [cursor=pointer]:
+          - /url: "#/shop"
+          - generic [ref=e15]: 🎁
+          - text: 文创商城
+      - link "登录" [ref=e17] [cursor=pointer]:
+        - /url: "#/login"
+  - main [ref=e18]
+  - contentinfo [ref=e19]:
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - generic [ref=e22]: 🏛️ 寻觅金陵
+        - paragraph [ref=e23]: 沉浸式金陵文旅探索平台，以技术赋能文化，让千年金陵触手可及。
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - heading "探索" [level=4] [ref=e26]
+          - link "景点探索" [ref=e27] [cursor=pointer]:
+            - /url: "#/spots"
+          - link "美食发现" [ref=e28] [cursor=pointer]:
+            - /url: "#/food"
+          - link "文创商城" [ref=e29] [cursor=pointer]:
+            - /url: "#/shop"
+        - generic [ref=e30]:
+          - heading "用户" [level=4] [ref=e31]
+          - link "个人中心" [ref=e32] [cursor=pointer]:
+            - /url: "#/profile"
+          - link "我的订单" [ref=e33] [cursor=pointer]:
+            - /url: "#/profile/orders"
+          - link "我的收藏" [ref=e34] [cursor=pointer]:
+            - /url: "#/profile/favorites"
+        - generic [ref=e35]:
+          - heading "关于" [level=4] [ref=e36]
+          - generic [ref=e37]: 中国大学生计算机设计大赛
+          - generic [ref=e38]: Web应用与开发赛道
+          - generic [ref=e39]: V2.0 最终执行版
+      - generic [ref=e41]:
+        - paragraph [ref=e42]: © 2026 寻觅金陵 — 沉浸式文旅Web应用
+        - paragraph [ref=e43]: 金陵城墙灰 · 琉璃黄 · 云锦红 · 宣纸白
+  - generic [ref=e46] [cursor=pointer]: 🧑‍🦱
